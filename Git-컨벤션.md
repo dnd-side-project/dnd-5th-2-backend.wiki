@@ -1,5 +1,5 @@
 # 목차
-* [Git - Commit Message Convetion](#git--commit-message-convetion)
+* [Git - Commit Message Convetion](#git---commit-message-convetion)
   * [기본 구성](#기본-구성)
   * [타입(Type)](#타입type)
     + [태그의 종류](#태그의-종류)
